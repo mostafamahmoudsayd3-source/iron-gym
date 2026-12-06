@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON GYM | Bodybuilding Club</title>
+    <link rel="stylesheet" href="styel.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">IRON<span>GYM</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="login-btn" id="openLogin">Login</button>
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="red-text">WELCOME TO IRON GYM</p>
+        <h1>BUILD YOUR<br><span>PERFECT BODY</span></h1>
+        <p>
+            Train hard. Stay strong. Never give up.
+            Start your fitness journey with us today.
+        </p>
+
+        <a href="#membership" class="main-btn">JOIN US NOW</a>
+        <a href="#about" class="secondary-btn">LEARN MORE</a>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div>
+        <h2>500+</h2>
+        <p>MEMBERS</p>
+    </div>
+    <div>
+        <h2>15+</h2>
+        <p>PROFESSIONAL TRAINERS</p>
+    </div>
+    <div>
+        <h2>20+</h2>
+        <p>FITNESS PROGRAMS</p>
+    </div>
+    <div>
+        <h2>10+</h2>
+        <p>YEARS EXPERIENCE</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+    <div class="about-image"></div>
+
+    <div class="about-content">
+        <p class="red-text">ABOUT OUR GYM</p>
+        <h2>WE ARE HERE TO<br>BUILD YOUR <span>STRENGTH</span></h2>
+
+        <p>
+            IRON GYM is a modern bodybuilding and fitness center.
+            We help you improve your fitness with professional trainers,
+            modern equipment and customized workout programs.
+        </p>
+
+        <div class="features">
+            <p>✓ Professional Trainers</p>
+            <p>✓ Modern Equipment</p>
+            <p>✓ Personal Training</p>
+            <p>✓ Friendly Environment</p>
+        </div>
+
+        <a href="#contact" class="main-btn">CONTACT US</a>
+    </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="section programs" id="programs">
+    <div class="section-title">
+        <p class="red-text">WHAT WE OFFER</p>
+        <h2>OUR <span>PROGRAMS</span></h2>
+        <p>Choose your training program and start today.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="program-image image1"></div>
+            <div class="card-content">
+                <h3>BODYBUILDING</h3>
+                <p>Strength and resistance training programs.</p>
+                <a href="#membership">Read More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="program-image image2"></div>
+            <div class="card-content">
+                <h3>FITNESS</h3>
+                <p>Improve your general fitness and endurance.</p>
+                <a href="#membership">Read More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="program-image image3"></div>
+            <div class="card-content">
+                <h3>CARDIO</h3>
+                <p>Build stamina and improve cardiovascular health.</p>
+                <a href="#membership">Read More →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- TRAINERS -->
+<section class="section trainers" id="trainers">
+    <div class="section-title">
+        <p class="red-text">MEET OUR TEAM</p>
+        <h2>PROFESSIONAL <span>TRAINERS</span></h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="trainer-card">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600" alt="Trainer">
+            <h3>AHMED MOHAMED</h3>
+            <p>Bodybuilding Coach</p>
+        </div>
+
+        <div class="trainer-card">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Trainer">
+            <h3>OMAR ALI</h3>
+            <p>Fitness Coach</p>
+        </div>
+
+        <div class="trainer-card">
+            <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=600" alt="Trainer">
+            <h3>MOHAMED HASSAN</h3>
+            <p>Personal Trainer</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section class="section membership" id="membership">
+    <div class="section-title">
+        <p class="red-text">OUR MEMBERSHIP</p>
+        <h2>CHOOSE YOUR <span>PLAN</span></h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="price-card">
+            <h3>BASIC PLAN</h3>
+            <h2>500 EGP</h2>
+            <p>1 Month Membership</p>
+            <ul>
+                <li>Gym Access</li>
+                <li>Basic Equipment</li>
+                <li>Locker Room</li>
+            </ul>
+            <button class="plan-btn" data-plan="Basic">Choose Plan</button>
+        </div>
+
+        <div class="price-card featured">
+            <span class="popular">POPULAR</span>
+            <h3>STANDARD PLAN</h3>
+            <h2>1200 EGP</h2>
+            <p>3 Months Membership</p>
+            <ul>
+                <li>Full Gym Access</li>
+                <li>Professional Trainers</li>
+                <li>Workout Programs</li>
+                <li>Locker Room</li>
+            </ul>
+            <button class="plan-btn" data-plan="Standard">Choose Plan</button>
+        </div>
+
+        <div class="price-card">
+            <h3>PREMIUM PLAN</h3>
+            <h2>4000 EGP</h2>
+            <p>12 Months Membership</p>
+            <ul>
+                <li>Full Gym Access</li>
+                <li>Personal Training</li>
+                <li>Workout Programs</li>
+                <li>Nutrition Guidance</li>
+            </ul>
+            <button class="plan-btn" data-plan="Premium">Choose Plan</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+    <div class="section-title">
+        <p class="red-text">GET IN TOUCH</p>
+        <h2>CONTACT <span>US</span></h2>
+        <p>Have a question? Send us a message.</p>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+        <input type="text" id="contactName" placeholder="Your Name" required>
+        <input type="email" id="contactEmail" placeholder="Your Email" required>
+        <input type="text" id="contactSubject" placeholder="Subject" required>
+        <textarea id="contactMessage" placeholder="Your Message" required></textarea>
+        <button type="submit" class="main-btn">SEND MESSAGE</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2 class="logo">IRON<span>GYM</span></h2>
+    <p>Build Your Strength. Build Your Future.</p>
+    <p>© 2026 IRON GYM. All Rights Reserved.</p>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeLogin">×</button>
+
+        <h2 id="authTitle">LOGIN</h2>
+        <p>Welcome to IRON GYM</p>
+
+        <form id="authForm">
+            <input type="text" id="authName" placeholder="Full Name" hidden>
+            <input type="email" id="authEmail" placeholder="Email Address" required>
+            <input type="password" id="authPassword" placeholder="Password" required minlength="6">
+
+            <button type="submit" class="main-btn" id="authSubmit">LOGIN</button>
+        </form>
+
+        <p class="switch-auth">
+            <span id="switchText">Don't have an account?</span>
+            <button id="switchAuth">Register</button>
+        </p>
+    </div>
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
